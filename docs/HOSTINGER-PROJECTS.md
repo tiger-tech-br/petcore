@@ -1,6 +1,6 @@
 # Itens em execução e tarefas concluídas na Hostinger
 
-Conferência de 20/11/2026 na VPS 2162451. A lista pode mostrar como **interrompido** um contêiner que executou uma tarefa pontual e terminou normalmente. Esse estado, sozinho, não indica falha.
+Estado atualizado em 29/11/2026 na VPS 2162451. Aplicação/proxy e três agendadores foram conferidos em execução com a versão de GPS `09dbaf55`, usando `petcore_gps_20261128`; o Beauty Barber continuou com três contêineres em execução. A lista pode mostrar como **interrompido** um contêiner que executou uma tarefa pontual e terminou normalmente. Esse estado, sozinho, não indica falha.
 
 | Projeto | O que deve permanecer em execução |
 |---|---|
@@ -11,6 +11,8 @@ Conferência de 20/11/2026 na VPS 2162451. A lista pode mostrar como **interromp
 | `beautybarber` | Três contêineres separados, em execução; banco saudável. Não foram alterados na migração do PetCore |
 
 Os demais itens com nomes como `restore`, `schema-stage`, `public-proof`, `backup-proof`, `release`, `preflight` e `copy` foram utilizados para instalação, transferência e verificações. Os registros conferidos de restauração, esquema, código, backup e validação pública indicaram sucesso. Há também tentativas antigas de construção que não produziram contêineres. Não é necessário deixar todas essas tarefas em execução.
+
+As tarefas `petcore-gps-build-20261128`, `petcore-gps-backup-20261128`, `petcore-gps-migrate-20261128` e `petcore-gps-smoke-20261128` também são pontuais e estão finalizadas. O teste público de GPS passou em 74 verificações e removeu seus cadastros fictícios. O backup anterior à migration foi criado, mas não foi restaurado nesta rodada. Resultados em [GPS-ROLLOUT-20261128.json](evidence/GPS-ROLLOUT-20261128.json) e [GPS-LIVE-20261129.json](evidence/GPS-LIVE-20261129.json). Não reinicie essas tarefas para tentar deixá-las verdes na lista.
 
 **Não clique em iniciar todos os projetos.** Algumas tarefas possuem travas para evitar repetição e outras só fazem sentido durante uma preparação específica. Não exclua projetos para limpar a lista sem conferir os volumes: um volume que contém banco, arquivos, certificados ou configurações privadas pode ser compartilhado com um serviço ativo.
 

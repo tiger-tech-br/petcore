@@ -1,9 +1,16 @@
 # Táxi Dog no PetCore
 
-## Atualização de 27/11 — GPS preparado localmente
+## Atualização de 29/11 — GPS publicado e conferido
 
-O acompanhamento de motoristas para Táxi Dog e entregas está implementado localmente, com mapas OpenStreetMap, rotas abertas no Google Maps, área do motorista e link/QR temporários para o cliente. Não foi publicado na Hostinger; a migration 025 permanece apenas no banco isolado de testes. O APK 1.0.3/código 4 foi gerado e assinado com a mesma chave; precisa de teste físico de GPS. Passaram 278 integrações, 40 testes web e 12 Java; a prévia visual foi bloqueada pelo canal nativo indisponível. Consulte [o guia de acompanhamento](TRACKING.md) e as evidências recentes. A última publicação comprovada continua sendo b6ababb505caf8af76592a0a5127c8d58ae4cbe3.
+A revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` está publicada em https://petcore.tigertech.dev.br. Aplicação e os três agendadores usam o volume `petcore_gps_20261128` em montagens somente de leitura; app/proxy e rotinas foram encontrados em execução. O banco tem **59 tabelas e 24 migrations**, incluindo `025_transport_tracking.sql` e excluindo a 016 separada. O backup anterior à migration inclui objetos; sua restauração não foi testada nesta rodada.
 
+O ensaio HTTPS publicado passou em **74 verificações**, com contas e coordenadas fictícias: autenticação, permissões, isolamento, início e envio da posição, consulta pública limitada, parada, revogação no encerramento e invalidação dos cookies no logout. A limpeza dos cadastros temporários foi confirmada; nenhum e-mail, cobrança ou GPS real foi usado. A saúde respondeu `{ok:true,database:true}`. Os três contêineres do Beauty Barber continuam em execução e não foram alterados. Evidência: [GPS-LIVE-20261129.json](evidence/GPS-LIVE-20261129.json).
+
+O GPS de Táxi Dog e entregas é opcional por empresa e continua **desativado por padrão**. O responsável ativa em Configurações → Localização e motoristas, vincula a conta do motorista e atribui as viagens; a captura depende de início explícito pelo motorista. Há mapa OpenStreetMap e link/QR temporários para o cliente; o botão de rota abre o Google Maps externo, sem cálculo de trajeto ou previsão de chegada dentro do PetCore.
+
+O APK **1.0.3/código 4** está assinado com o mesmo certificado e pronto para instalação sobre a versão anterior. **O teste físico de GPS, permissões, notificação, tela apagada e retorno da rede continua pendente**; não confundir o ensaio do servidor com esse teste. Documentos continuam `published=false`, sem aprovação jurídica ou liberação comercial por este registro. Consulte [TRACKING.md](TRACKING.md) e [ANDROID.md](ANDROID.md).
+
+As atualizações datadas abaixo são históricas quando divergirem deste estado.
 
 O transporte é um recurso opcional da mesma empresa no PetCore. A configuração começa desativada: nenhum pet shop recebe corridas, motoristas ou valores fictícios automaticamente. O módulo organiza o transporte de pets relacionado a um atendimento; não é uma loja virtual nem um sistema de entrega de produtos.
 
@@ -16,7 +23,7 @@ O transporte é um recurso opcional da mesma empresa no PetCore. A configuraçã
 
 ## Reserva junto com o atendimento
 
-Em Novo agendamento, selecione os serviços de banho/tosa e o profissional normalmente. Ao solicitar Táxi Dog, escolha o serviço de transporte, endereço, referência, observações e motorista/intervalo para cada trecho solicitado.
+Em Novo agendamento, selecione os serviços de banho/tosa e um horário disponível; o sistema define quem atende conforme habilitação e disponibilidade. Ao solicitar Táxi Dog, escolha o serviço de transporte, endereço, referência, observações e motorista/intervalo para cada trecho solicitado.
 
 A busca deve terminar até o começo do atendimento. A entrega deve começar após o término previsto do atendimento. Os intervalos são verificados na agenda própria dos motoristas, com proteção contra reservas simultâneas. Datas novas são futuras e interpretadas no fuso do pet shop.
 
@@ -30,7 +37,7 @@ O controle registra as etapas informadas pela equipe. Na busca: agendado, a cami
 
 O banho só começa depois da chegada ou do cancelamento explícito da busca, quando o tutor traz o pet por conta própria. A entrega depende do encerramento do atendimento. Se o banho for cancelado depois de uma chegada registrada, a volta para casa permanece planejada. Um motorista não pode iniciar duas viagens ao mesmo tempo, mesmo que o horário previsto da primeira já tenha passado.
 
-O módulo não coleta localização nem apresenta GPS em tempo real. Não há rastreamento automático, cálculo de distância ou confirmação automática de chegada. O telefone do motorista é um contato de cadastro, não uma integração com o aparelho dele.
+O acompanhamento opcional publicado em 29/11 usa a conta vinculada do motorista e início explícito do compartilhamento durante a viagem. A equipe pode gerar link/QR temporários para o cliente. O mapa mostra somente a última posição, com horário e precisão; a rota abre no Google Maps externo. Não há cálculo de distância ou confirmação automática de chegada pelo PetCore. O telefone cadastrado não inicia captura. Consulte [o guia de GPS](TRACKING.md), incluindo os limites do navegador e o teste físico pendente do APK 1.0.3.
 
 ## Cobrança
 

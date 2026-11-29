@@ -1,5 +1,13 @@
 # PetCore — gestão para pet shops
 
+## Atualização de 29/11 — GPS publicado na Hostinger
+
+O acompanhamento de Táxi Dog e entregas está publicado em https://petcore.tigertech.dev.br, revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22`. Aplicação e três rotinas usam `petcore_gps_20261128` somente de leitura; banco com 59 tabelas e 24 migrations, sem a 016 separada. O ensaio HTTPS passou em 74 verificações com contas e coordenadas fictícias e limpeza confirmada. API/banco saudáveis; Beauty Barber preservado. Evidência: [GPS-LIVE-20261129.json](docs/evidence/GPS-LIVE-20261129.json).
+
+O responsável ativa o recurso opcional em Configurações → Localização e motoristas, vincula uma conta ao motorista e atribui a viagem ou entrega. A captura exige início explícito pelo motorista. A equipe pode compartilhar link/QR temporário com o cliente. O mapa usa OpenStreetMap; o botão de rota abre o Google Maps externo. Não há cálculo de trajeto ou previsão de chegada dentro do PetCore.
+
+O [APK 1.0.3](releases/PetCore-1.0.3.apk), código 4, está assinado com o mesmo certificado para instalar sobre a versão anterior. O teste físico de GPS com tela apagada, permissões e notificação continua pendente. Documentos jurídicos permanecem rascunhos; esta publicação não representa liberação comercial integral. Consulte [o guia de GPS](docs/TRACKING.md) e [o prompt de continuidade](PROMPT-CHATGPT-GRATUITO.md). Os registros datados abaixo são históricos quando divergirem deste estado.
+
 ## Atualização de 22/11 — entregas e catálogo publicados
 
 A revisão `b6ababb505caf8af76592a0a5127c8d58ae4cbe3` foi publicada em https://petcore.tigertech.dev.br. Entregas opcionais recebem pedidos internos de WhatsApp/telefone e solicitações do catálogo público com link e QR próprios. O cliente escolhe produtos marcados para o catálogo; confirmar o pedido cria uma única comanda e baixa de estoque. As etapas são Preparando, Saiu para entrega, Entregue e Cancelado. Taxa fixa ou a combinar; recebimento registrado no Financeiro, sem cobrança on-line automática. Não há GPS/rotas nesta revisão; a ampliação para produtos e Táxi Dog está no prompt específico.

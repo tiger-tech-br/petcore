@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/Sao_Paulo",
+  "origin": "https://petcore.tigertech.dev.br",
+  "revision": "09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22",
+  "deployment": {
+    "provider": "Hostinger VPS",
+    "vpsId": 2162451,
+    "sourceVolume": "petcore_gps_20261128",
+    "applicationSourceReadbackVerified": true,
+    "jobsSourceReadbackVerified": true,
+    "applicationAndProxyRunning": true,
+    "maintenanceRemindersBackupRunning": true,
+    "migrations": 24,
+    "tables": 59,
+    "migration016Excluded": true
+  },
+  "publicSmoke": {
+    "ok": true,
+    "checks": 74,
+    "fictive": true,
+    "cleanup": true,
+    "revision": "09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22",
+    "project": "petcore-gps-smoke-20261128",
+    "observedVia": "hPanel container Logs",
+    "coverage": [
+      "HTTPS login and secure HttpOnly cookie",
+      "driver-only permission and assigned jobs",
+      "cross-driver and cross-tenant access denied",
+      "departure and explicit consent required",
+      "upload grant required and bound to tracking session",
+      "fictitious latest position",
+      "team-only share and minimal public response",
+      "explicit stop revokes upload grant",
+      "delivery completion revokes upload grant and public link, clears position and hashes",
+      "no payment or financial ledger entries",
+      "logout revokes cookies",
+      "fixture ownership guards and deletion of temporary tenants/users/sessions/audit/tracking records"
+    ],
+    "endToEndTransportFixture": "delivery",
+    "taxiDogCoverage": "local integration tests; not a separate live canary",
+    "realLocation": false,
+    "realCustomerData": false,
+    "messagesSent": false,
+    "actualPayment": false
+  },
+  "publicHealth": {
+    "ok": true,
+    "database": true
+  },
+  "publicInterface": {
+    "loginRendered": true,
+    "script": "/assets/index-DeGRF1-3.js",
+    "stylesheet": "/assets/index-CQtJXJBt.css"
+  },
+  "otherProjects": {
+    "beautyBarberContainersRunning": 3,
+    "modified": false
+  },
+  "activation": {
+    "perTenant": true,
+    "enabledByDefault": false,
+    "realLocationCaptured": false
+  },
+  "backup": {
+    "preMigrationBackupId": "47fc8f3e-7d0c-4439-9d91-8e038c4e3013",
+    "restorationVerified": false
+  },
+  "apk": {
+    "version": "1.0.3",
+    "versionCode": 4,
+    "physicalDeviceTested": false,
+    "backgroundLocationOnDeviceValidated": false
+  },
+  "legalDocumentsPublished": false
+}

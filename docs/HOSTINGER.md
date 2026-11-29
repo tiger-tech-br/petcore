@@ -1,9 +1,16 @@
 # Hostinger — operação e migração do PetCore
 
-## Atualização de 27/11 — GPS preparado localmente
+## Atualização de 29/11 — GPS publicado e conferido
 
-O acompanhamento de motoristas para Táxi Dog e entregas está implementado localmente, com mapas OpenStreetMap, rotas abertas no Google Maps, área do motorista e link/QR temporários para o cliente. Não foi publicado na Hostinger; a migration 025 permanece apenas no banco isolado de testes. O APK 1.0.3/código 4 foi gerado e assinado com a mesma chave; precisa de teste físico de GPS. Passaram 278 integrações, 40 testes web e 12 Java; a prévia visual foi bloqueada pelo canal nativo indisponível. Consulte [o guia de acompanhamento](TRACKING.md) e as evidências recentes. A última publicação comprovada continua sendo b6ababb505caf8af76592a0a5127c8d58ae4cbe3.
+A revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` está publicada em https://petcore.tigertech.dev.br. Aplicação e os três agendadores usam o volume `petcore_gps_20261128` em montagens somente de leitura; app/proxy e rotinas foram encontrados em execução. O banco tem **59 tabelas e 24 migrations**, incluindo `025_transport_tracking.sql` e excluindo a 016 separada. O backup anterior à migration inclui objetos; sua restauração não foi testada nesta rodada.
 
+O ensaio HTTPS publicado passou em **74 verificações**, com contas e coordenadas fictícias: autenticação, permissões, isolamento, início e envio da posição, consulta pública limitada, parada, revogação no encerramento e invalidação dos cookies no logout. A limpeza dos cadastros temporários foi confirmada; nenhum e-mail, cobrança ou GPS real foi usado. A saúde respondeu `{ok:true,database:true}`. Os três contêineres do Beauty Barber continuam em execução e não foram alterados. Evidência: [GPS-LIVE-20261129.json](evidence/GPS-LIVE-20261129.json).
+
+O GPS de Táxi Dog e entregas é opcional por empresa e continua **desativado por padrão**. O responsável ativa em Configurações → Localização e motoristas, vincula a conta do motorista e atribui as viagens; a captura depende de início explícito pelo motorista. Há mapa OpenStreetMap e link/QR temporários para o cliente; o botão de rota abre o Google Maps externo, sem cálculo de trajeto ou previsão de chegada dentro do PetCore.
+
+O APK **1.0.3/código 4** está assinado com o mesmo certificado e pronto para instalação sobre a versão anterior. **O teste físico de GPS, permissões, notificação, tela apagada e retorno da rede continua pendente**; não confundir o ensaio do servidor com esse teste. Documentos continuam `published=false`, sem aprovação jurídica ou liberação comercial por este registro. Consulte [TRACKING.md](TRACKING.md) e [ANDROID.md](ANDROID.md).
+
+As atualizações datadas abaixo são históricas quando divergirem deste estado.
 
 ## Atualização de 22/11 — entregas e catálogo publicados
 

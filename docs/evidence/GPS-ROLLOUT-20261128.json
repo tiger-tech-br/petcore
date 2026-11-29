@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-28",
+  "revision": "09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22",
+  "build": {
+    "ok": true,
+    "archiveSha256": "d5c42c20bfd0e57a997e3d14a73084cca2ef5cf50a0aa5faa7d34d0559b35a45",
+    "manifestSha256": "030f717489d3e84a287104db2bf5a2d9f38ce1110dc2dada758ed02aad8f87a9"
+  },
+  "backup": {
+    "id": "47fc8f3e-7d0c-4439-9d91-8e038c4e3013",
+    "sha256": "1a890d85ed83ee8b322e436fcd12e20f7f93e48505542267f765371d715a817f",
+    "sizeBytes": 229541,
+    "objectsIncluded": true,
+    "retentionDryRun": true,
+    "previousRecordsPreserved": true,
+    "restorationVerified": false
+  },
+  "migration": {
+    "ok": true,
+    "migrations": 24,
+    "tables": 59,
+    "filename": "025_transport_tracking.sql",
+    "sha256": "67bb041007e2709cd07788f3c2f02d9b0dfb618db74db6adce13834e7e676228",
+    "verifiedTLS": true,
+    "defaultPrivileges": true,
+    "runtimeCRUDVerified": true,
+    "migration016Excluded": true
+  },
+  "applicationRolloutSubmitted": true,
+  "jobsRolloutSubmitted": true,
+  "publicSmokeVerified": true,
+  "legalDocumentsPublished": false,
+  "verifiedDate": "2026-11-29",
+  "sourceVolume": "petcore_gps_20261128",
+  "applicationSourceReadbackVerified": true,
+  "jobsSourceReadbackVerified": true,
+  "applicationAndJobsRunning": true,
+  "publicSmokeChecks": 74,
+  "publicSmokeCleanup": true,
+  "publicHealthVerified": true,
+  "liveEvidence": "GPS-LIVE-20261129.json",
+  "physicalApkGpsValidated": false
+}

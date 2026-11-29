@@ -1,33 +1,31 @@
-# Continuar o GPS do PetCore — 27/11/2026
+# Continuar o GPS do PetCore — publicado, estado em 29/11/2026
 
-Continue o projeto existente PetCore. O GPS para Táxi Dog e entregas de produtos **já foi desenvolvido localmente**. Não recrie esse trabalho. Leia PROMPT-CHATGPT-GRATUITO.md, docs/TRACKING.md e docs/ANDROID.md. Um chat sem acesso ao computador precisa receber os arquivos de código necessários; nunca envie .env, senhas, tokens, chaves ou pastas privadas.
+Continue o projeto existente PetCore. O GPS para Táxi Dog e entregas de produtos **já está publicado e conferido na Hostinger**. Não recrie esse trabalho. Leia PROMPT-CHATGPT-GRATUITO.md, docs/TRACKING.md, docs/ANDROID.md e docs/evidence/GPS-LIVE-20261129.json. Um chat sem acesso ao computador precisa receber os arquivos de código necessários; nunca envie .env, senhas, tokens, chaves ou pastas privadas.
 
-## Decisões aprovadas
+## Publicação comprovada
 
-- O mesmo PetCore atende vários pet shops. GPS opcional por empresa, sem forçar uso em quem trabalha só com banho e tosa.
-- Leaflet e mapa OpenStreetMap com atribuição. Rotas abertas externamente pelo botão Google Maps. Não contratar APIs ou recursos pagos sem orçamento aprovado.
-- O motorista tem conta vinculada ao cadastro da mesma empresa e permissão transport_driver. Minhas viagens mostra somente serviços atribuídos. A equipe atribui o motorista no Táxi Dog ou entrega.
-- Captura somente depois de ação explícita durante serviço ativo. Mostrar atividade e Parar compartilhamento. No navegador, ocultar a página encerra a captura. O APK 1.0.3 usa serviço nativo com notificação; testar fisicamente antes de afirmar suporte validado a tela apagada.
-- Link e QR /acompanhar/<token> temporários por serviço. Cliente vê apenas estado/posição/atualização/precisão; não recebe acesso a contatos, endereços, contas ou outras viagens.
-- Última posição apenas; sem histórico de percurso. Sessão máxima de 12 horas, desatualizado após 90 segundos; encerramento revoga credenciais e limpa coordenadas. Manutenção limpa metadados após 24 horas.
-- GPS não conclui etapas, não calcula tarifa por quilômetro e não registra pagamento. Preservar custódia dos pets, conflitos, cobrança única, estoque e isolamento por empresa.
+Endereço: https://petcore.tigertech.dev.br. Revisão de execução: **09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22**. A aplicação e as três rotinas usam o volume petcore_gps_20261128 somente de leitura. Aplicação, PostgreSQL 18.7 e armazenamento privados ficam na Hostinger VPS 2162451. Não recriar Railway ou Neon. Beauty Barber compartilha a VPS e não deve ser alterado.
 
-## Arquivos e estado
+A migration 025_transport_tracking.sql foi aplicada após backup do banco e objetos; 24 migrations, 59 tabelas, privilégios restritos e conexão TLS conferidos. A cópia foi criada e verificada, mas não foi restaurada. A versão anterior está preservada para reversão. **Não execute, modifique ou publique api/sql/016_taxi_driver_accounts.sql; não mexa no arquivo NUL.**
 
-Migration nova: api/sql/025_transport_tracking.sql. Foi aplicada no PostgreSQL 18.7 local isolado, **não na Hostinger**. Não execute, modifique ou publique api/sql/016_taxi_driver_accounts.sql; não mexa no arquivo NUL.
+Em 29/11 o ensaio pelo HTTPS publicado passou em **74 verificações**, com contas e coordenadas fictícias, incluindo autenticação, permissões, isolamento de empresas/motoristas, início explícito, envio e leitura da posição, compartilhamento público mínimo e revogação. Registros e sessões fictícios removidos. Sem GPS real, e-mail ou pagamento. API/banco saudáveis; Beauty Barber com três contêineres em execução, sem alterações.
 
-API: trackingRoutes.ts, trackingService.ts; integrações com autenticação, transporte, financeiro, privacidade, manutenção e exportação privada. Interface: DriverTrackingPage, TrackingPanel, TrackingLocationView, PublicTrackingPage, TransportSettingsPanel, TrackingActivityBar e trackingCapture. Android: TrackingService, TrackingHttp, TrackingPolicy e ponte separada PetCoreTracking, preservando exportação/fotos/navegação existentes.
+Antes da publicação: 278 integrações (23 GPS e 6 privacidade incluídas), 45 unidades API, 40 web e 12 Java passaram; API/web compilados. Android lint sem erros/dez avisos, APK assinado v2/v3. Em 28/11 houve conferência visual fictícia em 390px e 1366px, mapa/atribuição/QR e estados encerrado/desatualizado, sem excesso horizontal. Não somar rodadas repetidas.
 
-Passaram **278 integrações** na rodada final, incluindo **29 específicas (23 GPS e 6 privacidade)**. Também passaram 45 unidades API, 40 web e 12 Java, com API/web compilados. APK 1.0.3 assinado, v2/v3 válidas, certificado preservado; lint zero erros/dez avisos. UI visual bloqueada por timeout do canal nativo na primeira chamada IAB. Nenhuma publicação ou teste físico GPS foi realizado.
+## Funcionamento aprovado
 
-Último runtime publicado comprovado: b6ababb505caf8af76592a0a5127c8d58ae4cbe3 (22/11), em https://petcore.tigertech.dev.br. Aplicação, PostgreSQL e armazenamento ficam na Hostinger VPS 2162451. Não recriar Railway ou Neon. Beauty Barber compartilha a VPS e não deve ser alterado.
+- Um único PetCore para vários pet shops. GPS opcional por empresa, **desativado por padrão**. O responsável ativa em Configurações → Localização e motoristas e vincula uma conta ao motorista da mesma empresa.
+- Minhas viagens usa permissão transport_driver e mostra somente serviços atribuídos. A equipe atribui o motorista na viagem Táxi Dog ou entrega. A navegação exclusiva desse perfil é Viagens/Mais; os demais mantêm Hoje/Agenda/Clientes/Mais fixa.
+- Leaflet/OpenStreetMap com atribuição. Google Maps abre a rota externamente. Não há cálculo de rota pelas ruas, distância ou previsão de chegada dentro do PetCore. Não contratar API paga sem orçamento aprovado.
+- Captura somente depois de ação explícita durante serviço ativo. Mostrar atividade e Parar compartilhamento. No navegador, ocultar a página encerra a captura. No APK 1.0.3 há serviço nativo com notificação; **o funcionamento com tela apagada ainda precisa de teste físico**.
+- A equipe gera link e QR temporários /acompanhar/<token> por serviço. A página pública só recebe posição, precisão, estado e atualização, sem contatos, endereços ou outras viagens. Não publicar tokens reais em documentos ou no chat.
+- Última posição apenas, sem histórico do percurso. Sessão máxima de 12h; após 90s a posição fica marcada como desatualizada. Parada, conclusão, cancelamento e revogação limpam coordenadas e credenciais. Manutenção limpa metadados encerrados após 24h.
+- Grants de captura vinculados ao login original; logout/troca de empresa e revogação invalidam o acesso correspondente. GPS não registra pagamento, não calcula tarifa e não conclui automaticamente etapas. Preservar custódia de pets, estoque, cobrança única e isolamento por empresa.
 
-## O que concluir
+## APK e próxima validação
 
-1. Conferir código e contratos entre API, web e Android; corrigir somente falhas demonstradas. Executar testes e build proporcionais à alteração. Verificar interface em celular e desktop com dados fictícios.
-2. O APK 1.0.3/código 4 já foi gerado: releases/PetCore-1.0.3.apk; SHA-256 5c7673a451a2161defb9050022c6192a75942bec572eefcb2eb556d8912f3118. Certificado preservado. Depois da publicação, orientar teste físico de permissões, notificação, tela apagada, Maps, perda de rede e parada. Nunca substituir a chave ou publicar material privado. Manter o 1.0.2 preservado.
-3. Recuperar acesso administrativo autorizado à Hostinger por um meio disponível. O controle do navegador foi interrompido por não confirmar a URL do Chrome. Não contornar esse bloqueio e não dizer que uma publicação ocorreu.
-4. Com acesso disponível, criar backup antes da migration, aplicar 025 com papel apropriado, verificar grants restritos e publicar revisão exata de API/web/manutenção. Conferir saúde e ensaio fictício com limpeza. GPS continua desativado por padrão; não captar localização real para o ensaio.
-5. Registrar revisão, banco e resultados em docs/evidence, atualizar os dois prompts e fornecer APK para teste físico. Se o acesso continuar indisponível, entregar código/binário e explicar a etapa concreta necessária à publicação.
+O arquivo **releases/PetCore-1.0.3.apk**, versão 1.0.3/código 4, está pronto para instalação por cima da versão anterior. SHA-256: 5c7673a451a2161defb9050022c6192a75942bec572eefcb2eb556d8912f3118. Mesmo certificado das versões anteriores; 1.0.2 preservado. Não gerar novo APK apenas por alterações remotas.
 
-Não prometer rota pelas ruas, distância ou previsão de chegada dentro do PetCore: esses cálculos são feitos pelo Google Maps externo. Não declarar adequação jurídica, aprovação de contratos ou liberação comercial: documentos continuam rascunhos. Preservar Free 30 dias, mensal R$ 35 e anual R$ 350, cachorro inteiro no login, fontes legíveis, avisos existentes e navegação móvel fixa sem rodapé adicional.
+O usuário prefere testar no próprio celular, sem depuração USB. Orientar instalação e teste com cadastro de teste: login/formulário/exportação/foto; permissão negada e concedida; início e parada explícitos; notificação; tela apagada; Google Maps/alternância de aplicativo; perda e retorno da conexão; revogação. Não declarar esses resultados antes do relato real. Registrar em docs/evidence e atualizar os prompts se houver correção.
+
+O módulo foi publicado e verificado no servidor; não confundir isso com validação física do GPS ou liberação comercial integral. Documentos continuam rascunhos, legal.published=false. Contratos e procedimentos jurídicos permanecem pendentes. Preserve Free30dias, mensal R$35, anual R$350, cachorro inteiro no login, fontes legíveis, posição dos avisos e navegação móvel fixa sem rodapé adicional.

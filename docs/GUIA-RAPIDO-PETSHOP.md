@@ -35,7 +35,7 @@ O responsável pode abrir **Configurações**, ativar **Agendamento pelo cliente
 
 **Situação conferida em 21/11:** o agendamento público está ativo para o Pet Shop Demonstração 1 na Hostinger. Em cada empresa, a disponibilidade depende da ativação do link, da empresa ativa e de uma assinatura que permita alterações. A publicação dos documentos continua pendente e não é apresentada como concluída pela ativação deste recurso.
 
-## Entregas de produtos — próxima atualização
+## Entregas de produtos
 
 **Publicado e conferido na Hostinger em 22/11/2026.** Ative as entregas nas preferências do pet shop, marque os produtos que deseja oferecer e configure o catálogo antes de compartilhar o link.
 
@@ -55,4 +55,14 @@ O cliente escolhe os produtos e as quantidades e informa nome, telefone e endere
 
 Se a taxa não estiver configurada, o catálogo informa que ela será combinada com o pet shop. Combine o valor antes de confirmar e informe a taxa, inclusive zero quando a entrega for gratuita. O pedido pelo catálogo não cobra o cliente pela internet. O pagamento é combinado com o pet shop e registrado no Financeiro quando recebido.
 
-As etapas são atualizadas pela equipe. Não há GPS, acompanhamento da localização do entregador ou cálculo automático de rota nesta atualização.
+As etapas são atualizadas pela equipe. O acompanhamento opcional da localização está disponível conforme as instruções abaixo. A rota é aberta no Google Maps; o PetCore não calcula o trajeto ou a previsão de chegada.
+
+## Localização do motorista e acompanhamento pelo cliente
+
+Para quem usa Táxi Dog ou entregas, abra **Configurações → Localização e motoristas**, ative o acompanhamento e vincule a conta da pessoa que dirige ao cadastro do motorista. Atribua esse motorista à viagem ou entrega. Quem não usa transporte pode manter tudo desligado.
+
+O motorista entra com a própria conta, abre **Minhas viagens**, inicia a etapa e escolhe **Iniciar compartilhamento**. A localização só é enviada após sua confirmação e autorização no aparelho. A equipe abre o acompanhamento do serviço e usa **Gerar link de acompanhamento** para copiar o link ou compartilhar o QR Code com o cliente. Esse é um terceiro tipo de QR, diferente dos QR de agendamento e catálogo.
+
+O cliente vê a posição e sua atualização, sem precisar entrar no sistema. Compartilhe o link somente com o cliente daquele serviço. Ao parar o compartilhamento ou encerrar a viagem, o acesso deixa de funcionar. A posição não conclui uma entrega nem registra pagamento automaticamente.
+
+No navegador, a página precisa permanecer visível. Para o serviço de localização no Android, instale o **APK 1.0.3**; o funcionamento com a tela apagada ainda precisa ser conferido no aparelho. Veja o [guia de localização](TRACKING.md).

@@ -4,7 +4,7 @@
 
 O arquivo `releases/PetCore-1.0.3.apk`, código **4**, tem **1.765.062 bytes**. SHA-256: `5c7673a451a2161defb9050022c6192a75942bec572eefcb2eb556d8912f3118`. A assinatura v2/v3 foi verificada e usa o mesmo certificado das versões anteriores: `740981c64caecfdf13e9add38633c4828334137d15f0a4581c5879077dcb19c1`. Os testes Java passaram em **12 casos**, sem falhas, e `lintRelease` terminou com **zero erros e 10 avisos**. O ciclo final de `assembleRelease` também passou após o congelamento dos fontes. Evidência: [ANDROID-GPS-20261127.json](evidence/ANDROID-GPS-20261127.json).
 
-A geração local do APK não comprova a publicação das APIs de GPS no servidor. Instale somente para validar a versão compatível com o código que for publicado. As seções de APK 1.0.2 e anteriores abaixo são históricas.
+**Servidor publicado e conferido em 29/11/2026:** a revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` está em https://petcore.tigertech.dev.br, com 74 verificações HTTPS aprovadas e limpeza dos dados fictícios confirmada. Evidência: [GPS-LIVE-20261129.json](evidence/GPS-LIVE-20261129.json). O APK 1.0.3 pode ser instalado sobre a versão anterior para validar GPS nativo. O ensaio do servidor não substitui o teste físico no aparelho; as seções de APK 1.0.2 e anteriores abaixo são históricas.
 
 A camada Android passa a oferecer localização durante uma viagem pela ponte separada `PetCoreTracking`, sem alterar a ponte de exportação `PetCoreNative`. O motorista toca em iniciar, confirma uma explicação nativa e autoriza localização e notificações. O serviço de localização fica em primeiro plano, com notificação persistente e ação **Parar compartilhamento**. Não há pedido de `ACCESS_BACKGROUND_LOCATION` nem captura automática no login. GPS/rede são recursos opcionais do aparelho: as demais funções do PetCore continuam disponíveis sem eles.
 
@@ -45,7 +45,7 @@ $androidGradleArgs = @('-Duser.home=C:\Users\andre','-cp','android/gradle/wrappe
 if ($LASTEXITCODE -eq 0) { npm run android:apk -- --offline --skip-build }
 ```
 
-Os registros abaixo são históricos; a entrega atual é a 1.0.2 acima.
+Os registros abaixo são históricos; a entrega atual é a 1.0.3 descrita no início deste documento.
 
 A revisão publicada de 11/11/2026 acrescenta o [Táxi Dog opcional](TAXI-DOG.md) pela interface/API remotas. A fonte maior para desktop tem um escopo separado e preserva os ajustes do aplicativo. Essas mudanças não alteram o pacote Android nem exigem gerar outro APK; não acrescentam GPS ou permissões de localização ao aparelho.
 
@@ -69,7 +69,7 @@ e3e26ee49df729278a9623d8adf5310d3570fbcfe603148fad5a0fe0c299d947
 
 Os metadados públicos e a soma estão em `releases/PetCore-1.0.1.apk.json` e `releases/PetCore-1.0.1.apk.sha256`. A assinatura usa o mesmo certificado da 1.0.0, SHA-256 `740981c64caecfdf13e9add38633c4828334137d15f0a4581c5879077dcb19c1`. O APK 1.0.0 e seus metadados foram preservados. O APK, os intermediários de compilação e a chave privada são ignorados pelo Git. Gerar o arquivo não publica o aplicativo na Play Store.
 
-**Registro histórico da atualização 1.0.1; a versão atual é 1.0.2 acima.** O contêiner Android mantém a proteção das barras do sistema, recortes e teclado e informa ao WebView que esses espaços já foram tratados. Isso evita descontar a mesma área novamente abaixo de Hoje/Agenda/Clientes/Mais. A correção inclui compatibilidade com recortes no Android 9/10 (API 28–29); uma atualização apenas da interface no servidor não altera o APK instalado.
+**Registro histórico da atualização 1.0.1; a versão atual é 1.0.3, descrita no início deste documento.** O contêiner Android mantém a proteção das barras do sistema, recortes e teclado e informa ao WebView que esses espaços já foram tratados. Isso evita descontar a mesma área novamente abaixo de Hoje/Agenda/Clientes/Mais. A correção inclui compatibilidade com recortes no Android 9/10 (API 28–29); uma atualização apenas da interface no servidor não altera o APK instalado.
 
 ## Aparência e uso
 

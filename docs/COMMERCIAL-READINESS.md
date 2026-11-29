@@ -1,9 +1,16 @@
 # PetCore — preparação comercial
 
-## Atualização de 27/11 — GPS preparado localmente
+## Atualização de 29/11 — GPS publicado e conferido
 
-O acompanhamento de motoristas para Táxi Dog e entregas está implementado localmente, com mapas OpenStreetMap, rotas abertas no Google Maps, área do motorista e link/QR temporários para o cliente. Não foi publicado na Hostinger; a migration 025 permanece apenas no banco isolado de testes. O APK 1.0.3/código 4 foi gerado e assinado com a mesma chave; precisa de teste físico de GPS. Passaram 278 integrações, 40 testes web e 12 Java; a prévia visual foi bloqueada pelo canal nativo indisponível. Consulte [o guia de acompanhamento](TRACKING.md) e as evidências recentes. A última publicação comprovada continua sendo b6ababb505caf8af76592a0a5127c8d58ae4cbe3.
+A revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` está publicada em https://petcore.tigertech.dev.br. Aplicação e os três agendadores usam o volume `petcore_gps_20261128` em montagens somente de leitura; app/proxy e rotinas foram encontrados em execução. O banco tem **59 tabelas e 24 migrations**, incluindo `025_transport_tracking.sql` e excluindo a 016 separada. O backup anterior à migration inclui objetos; sua restauração não foi testada nesta rodada.
 
+O ensaio HTTPS publicado passou em **74 verificações**, com contas e coordenadas fictícias: autenticação, permissões, isolamento, início e envio da posição, consulta pública limitada, parada, revogação no encerramento e invalidação dos cookies no logout. A limpeza dos cadastros temporários foi confirmada; nenhum e-mail, cobrança ou GPS real foi usado. A saúde respondeu `{ok:true,database:true}`. Os três contêineres do Beauty Barber continuam em execução e não foram alterados. Evidência: [GPS-LIVE-20261129.json](evidence/GPS-LIVE-20261129.json).
+
+O GPS de Táxi Dog e entregas é opcional por empresa e continua **desativado por padrão**. O responsável ativa em Configurações → Localização e motoristas, vincula a conta do motorista e atribui as viagens; a captura depende de início explícito pelo motorista. Há mapa OpenStreetMap e link/QR temporários para o cliente; o botão de rota abre o Google Maps externo, sem cálculo de trajeto ou previsão de chegada dentro do PetCore.
+
+O APK **1.0.3/código 4** está assinado com o mesmo certificado e pronto para instalação sobre a versão anterior. **O teste físico de GPS, permissões, notificação, tela apagada e retorno da rede continua pendente**; não confundir o ensaio do servidor com esse teste. Documentos continuam `published=false`, sem aprovação jurídica ou liberação comercial por este registro. Consulte [TRACKING.md](TRACKING.md) e [ANDROID.md](ANDROID.md).
+
+As atualizações datadas abaixo são históricas quando divergirem deste estado.
 
 ## Atualização de 22/11 — entregas e catálogo publicados
 
@@ -111,7 +118,9 @@ As evidências datadas abaixo são históricas. Não substituem a conferência d
 ## Código implementado
 
 - [x] Clientes/tutores, pets, profissionais, serviços, jornadas, agenda e lista de espera.
-- [x] Táxi Dog opcional: motoristas, buscas/entregas ligadas ao atendimento, agenda separada, taxa na comanda, cancelamento e proteções de retorno/privacidade. Sem GPS. Evidências locais da revisão de 11/11/2026: 152 testes aprovados, compilação e conferência de fontes desktop/móvel; publicação remota conferida em [TAXI-DOG.md](TAXI-DOG.md).
+- [x] Táxi Dog opcional: motoristas, buscas/entregas ligadas ao atendimento, agenda separada, taxa na comanda, cancelamento e proteções de retorno/privacidade. GPS opcional, última posição e link/QR temporários publicados e conferidos em 29/11; [guia e limites](TRACKING.md).
+- [x] Entregas de produtos: pedidos internos e catálogo público, confirmação com comanda/baixa única e etapas manuais; GPS opcional compartilhado com o módulo de transporte.
+- [ ] Teste físico de GPS no APK 1.0.3: permissões, notificação, tela apagada, Maps, perda/retorno de rede e parada/revogação. O servidor passou no ensaio HTTPS fictício, sem uso dos sensores do aparelho.
 - [x] CRM com carteira, segmentos, contatos manuais e tarefas de retorno.
 - [x] Produtos, movimentos de estoque, concorrência e histórico.
 - [x] Vendas/comandas internas, recebimentos parciais, despesas e caixa.
@@ -195,13 +204,13 @@ Não há cancelamento automático da recorrência pelos links PF. O botão do cl
 
 ## Limites do escopo
 
-O sistema gerencia o pet shop internamente, incluindo vendas no balcão e o Táxi Dog opcional vinculado ao atendimento. Não inclui loja virtual, entrega de produtos, status de pedidos de comércio eletrônico ou emissão fiscal. O transporte usa etapas manuais, sem GPS. Recursos de privacidade não são uma certificação de conformidade. O guia e as evidências de entrega do transporte ficam em [TAXI-DOG.md](TAXI-DOG.md).
+O sistema gerencia o pet shop, incluindo vendas no balcão, Táxi Dog vinculado ao atendimento e entregas de produtos. O catálogo público recebe solicitações sujeitas à confirmação do pet shop; não inclui checkout online de produtos, integração automática com transportadoras ou emissão fiscal. Etapas de transporte e recebimentos são registrados pela equipe. O GPS opcional mostra a última posição e oferece link/QR temporários; a rota é aberta no Google Maps externo, sem previsão de chegada no PetCore. O teste físico do GPS no APK 1.0.3 continua pendente. Recursos de privacidade não são certificação de conformidade. Guias: [Táxi Dog](TAXI-DOG.md) e [GPS](TRACKING.md).
 
-A homologação Hostinger já usa [petcore.tigertech.dev.br](https://petcore.tigertech.dev.br); o ambiente principal no Railway foi preservado. A transferência final da operação continua pendente.
+Aplicação, banco e arquivos ativos usam a Hostinger em [petcore.tigertech.dev.br](https://petcore.tigertech.dev.br). Railway e Neon são históricos e não integram a operação atual. O estado técnico publicado não aprova os documentos ou as pendências comerciais acima.
 
 ## Referências
 
-- [Guia de publicação](RAILWAY.md) e [operação/recuperação](OPERACAO.md).
+- [Operação na Hostinger](HOSTINGER.md) e [operação/recuperação](OPERACAO.md).
 - [Privacidade e procedimentos](PRIVACIDADE-LGPD.md).
 - [PagBank: recorrência](https://developer.pagbank.com.br/docs/pagamentos-recorrentes).
 - [ANPD: direitos e agentes de tratamento](https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes).
