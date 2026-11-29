@@ -1,5 +1,14 @@
 # PetCore — preparação comercial
 
+## Fechamento documental — resposta Hostinger em 29/11
+
+- [x] Hostinger: resposta analisada, entidade contratante em Chipre confirmada na fatura, VPS Campinas e duas cópias semanais com local Brasil no painel. Mecanismo principal identificado; acompanhar os acessos posteriores. [Revisão](REVISAO-HOSTINGER-20261129.md).
+- [ ] Concluir o enquadramento dos fluxos externos ainda abertos, principalmente e-mail Resend. A resposta da Hostinger não se estende automaticamente a outros fornecedores.
+- [ ] Finalizar as minutas com formulários públicos/catálogo/GPS opcional, revisar os campos restantes, registrar aprovação/vigência e publicar pelo fluxo próprio. Esta conferência não altera legal.published.
+- [ ] Aplicar na operação os procedimentos preparados para direitos, incidentes, encerramento e cópias externas. Não exigir repetição de testes comprovados ou cobrança artificial de PagBank.
+
+O teste físico de GPS no APK 1.0.3 é pendência desse recurso opcional; não bloqueia sozinho a gestão com GPS desativado. Recuperação de senha, restauração de banco/foto fictícia e guarda das chaves já possuem evidências. Os registros datados abaixo preservam o histórico.
+
 ## Atualização de 29/11 — GPS publicado e conferido
 
 A revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` está publicada em https://petcore.tigertech.dev.br. Aplicação e os três agendadores usam o volume `petcore_gps_20261128` em montagens somente de leitura; app/proxy e rotinas foram encontrados em execução. O banco tem **59 tabelas e 24 migrations**, incluindo `025_transport_tracking.sql` e excluindo a 016 separada. O backup anterior à migration inclui objetos; sua restauração não foi testada nesta rodada.

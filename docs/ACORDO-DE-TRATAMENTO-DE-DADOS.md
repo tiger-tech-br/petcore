@@ -1,6 +1,6 @@
 # Acordo de tratamento de dados do PetCore — versão para contratação
 
-> Atualização técnica de 27/11/2026 para revisão: GPS e fornecedores de mapas estão em preparação local, ainda sem publicação na VPS. Este rascunho não declara ativação ou aprovação jurídica.
+> Atualização técnica de 29/11/2026 para revisão: o GPS opcional foi publicado na Hostinger na revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` e começa desativado por pet shop. O teste físico do GPS no APK 1.0.3, inclusive com tela apagada, continua pendente. Este documento permanece rascunho, sem publicação jurídica ou declaração de conformidade.
 
 Preparado em 13/11/2026, com infraestrutura atualizada após o corte de 20/11/2026, para revisão e assinatura em cada contratação. Não está publicado nem assinado. Atendimento em até um dia útil, reembolso proporcional, janela de exportação e backups de 30 dias foram aprovados pelo responsável. Os campos do futuro contratante só são preenchidos quando houver um pet shop real.
 
@@ -14,7 +14,7 @@ O pet shop determina as finalidades e a base legal dos registros de clientes, tu
 
 ## Objeto, titulares e dados
 
-O tratamento operacional atende à gestão interna do pet shop: cadastros, agenda, lista de espera, profissionais, contatos e tarefas de relacionamento, estoque e controles financeiros. Pode envolver nome e contato dos tutores; informações e fotos dos pets vinculadas a esses responsáveis; observações necessárias ao serviço; profissionais, vínculos e permissões; agendamentos; registros comerciais e de recebimentos; histórico de autorização de lembretes; solicitações de suporte e privacidade. O Táxi Dog e o delivery opcionais acrescentam endereços, orientações, motoristas e etapas de busca/entrega. O acompanhamento opcional em preparação é descrito abaixo. O estabelecimento executa os serviços e o transporte.
+O tratamento operacional atende à gestão interna do pet shop: cadastros, agenda, lista de espera, profissionais, contatos e tarefas de relacionamento, estoque e controles financeiros. Pode envolver nome e contato dos tutores; informações e fotos dos pets vinculadas a esses responsáveis; observações necessárias ao serviço; profissionais, vínculos e permissões; agendamentos; registros comerciais e de recebimentos; histórico de autorização de lembretes; solicitações de suporte e privacidade. O Táxi Dog e o delivery opcionais acrescentam endereços, orientações, motoristas e etapas de busca/entrega. O acompanhamento opcional é descrito abaixo. O estabelecimento executa os serviços e o transporte.
 
 Os titulares incluem tutores, clientes, profissionais e demais pessoas cujos dados necessários sejam inseridos legitimamente. O estabelecimento deve evitar dados excessivos, documentos pessoais sem finalidade, dados de saúde de pessoas ou de crianças em campos livres e qualquer senha ou dado completo de cartão. Um novo uso, categoria de dado ou integração exige avaliação e atualização das instruções antes da ativação.
 
@@ -64,7 +64,9 @@ Antes da contratação, complete a identidade e o contato do pet shop, confira o
 
 Referências: [LGPD, especialmente arts. 5º, 37 a 39 e 46 a 50](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html), [ANPD — perguntas frequentes](https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes) e [ANPD — comunicação de incidentes](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis).
 
-## Acompanhamento opcional — adendo em preparação
+## Acompanhamento opcional — adendo do rascunho
+
+O recurso foi publicado em 29/11/2026 e começa desativado por pet shop. A ativação depende do responsável e o início da captura depende do motorista. O teste físico do GPS no APK 1.0.3 continua pendente, inclusive com tela apagada. A publicação técnica não publica este documento nem aprova os fluxos descritos.
 
 Localização opcional durante transportes: quando ativada pelo pet shop e iniciada explicitamente pelo motorista, trata a última latitude, longitude, precisão e horário para acompanhamento da viagem pela equipe autorizada e pelo cliente com link temporário. Não acompanha fora do serviço nem guarda histórico de percurso. A sessão dura no máximo 12 horas; encerrar revoga o acesso e limpa a posição. Metadados encerrados são removidos após 24 horas pela manutenção. O pet shop deve informar o motorista e avaliar a base legal adequada à relação concreta; a permissão do aparelho e a ação de iniciar não substituem essa avaliação.
 

@@ -1,6 +1,6 @@
 # Política de Privacidade do PetCore — versão para revisão final
 
-> Atualização técnica de 27/11/2026 para revisão: GPS e fornecedores de mapas estão em preparação local, ainda sem publicação na VPS. Este rascunho não declara ativação ou aprovação jurídica.
+> Atualização técnica de 29/11/2026 para revisão: o GPS opcional foi publicado na Hostinger na revisão `09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22` e começa desativado por pet shop. O teste físico do GPS no APK 1.0.3, inclusive com tela apagada, continua pendente. Este documento permanece rascunho, sem publicação jurídica ou declaração de conformidade.
 
 Revisão preparada em 13/11/2026, com infraestrutura atualizada após o corte de 20/11/2026. A vigência e a versão serão apresentadas no sistema após publicação autorizada. Este arquivo ainda não é o aviso publicado.
 
@@ -16,12 +16,16 @@ A Tiger Tech decide as finalidades dos dados necessários às contas, contratos,
 |---|---|
 | Acesso e equipe | Nome, e-mail, vínculos, permissões, hash de senha e sessão |
 | Gestão do pet shop | Contatos dos tutores; informações e fotos dos pets; profissionais, serviços, horários, atendimentos, observações e registros de relacionamento |
-| Táxi Dog opcional | Endereço, complemento, orientações, motorista e etapas de busca/entrega. O acompanhamento opcional em preparação é descrito abaixo |
+| Pedidos públicos de agendamento | Nome e telefone do tutor, e-mail opcional; nome, espécie, porte e raça informada do pet; serviços e horário solicitados |
+| Pedidos pelo catálogo de produtos | Nome, telefone, endereço, referência e observações informadas para a entrega; produtos, quantidades e valores do pedido |
+| Táxi Dog opcional | Endereço, complemento, orientações, motorista e etapas de busca/entrega. O acompanhamento opcional é descrito abaixo |
 | Financeiro e assinatura | Vendas, despesas e recebimentos registrados pela equipe; contratante, plano, referências de pagamento e períodos confirmados |
 | Atendimento | Solicitações, autoria, verificação proporcional de identidade e providências |
 | Segurança | Identificadores técnicos, tentativas de acesso e operações relevantes |
 
-Os dados vêm dos usuários autorizados, dos atendimentos e da utilização técnica do serviço. Evite inserir documentos pessoais, informações de saúde de pessoas ou de crianças, senhas e cartão completo em campos livres. Uma foto ou informação do pet pode identificar seu tutor.
+Os dados vêm dos usuários autorizados, dos pedidos enviados diretamente pelos tutores nos formulários públicos, dos atendimentos e da utilização técnica do serviço. Evite inserir documentos pessoais, informações de saúde de pessoas ou de crianças, senhas e cartão completo em campos livres. Uma foto ou informação do pet pode identificar seu tutor.
+
+Os formulários públicos permitem pedir um agendamento ou uma entrega e fornecem ao pet shop os dados necessários para conferir a disponibilidade, entrar em contato e confirmar ou recusar a solicitação. O envio não reserva sozinho um horário nem cobra o cliente. A vinculação a um cadastro existente depende de escolha explícita da equipe, sem associação automática apenas pelo telefone. Enviar um pedido não autoriza campanhas ou lembretes por e-mail.
 
 As finalidades são prestar e administrar o serviço, autenticar acessos, conferir assinaturas, responder pedidos e proteger a operação. Os fundamentos são avaliados por finalidade, incluindo execução contratual, obrigações e exercício de direitos. O pet shop faz a avaliação correspondente sobre os dados que controla. Aceitar os termos não constitui autorização geral para outros usos.
 
@@ -57,6 +61,8 @@ Antes da publicação, o responsável deve registrar o mecanismo aplicável a ca
 
 ## 6. Conservação e encerramento
 
+Os registros transitórios dos pedidos públicos de agendamento e catálogo são removidos pela manutenção após 30 dias da criação, quando ainda pendentes, ou da análise, quando confirmados ou recusados. Os dados incorporados aos cadastros, agendamentos, vendas e entregas após confirmação seguem o ciclo de conservação desses registros, descrito abaixo; a limpeza do pedido transitório não apaga esses cadastros confirmados.
+
 Os dados operacionais permanecem durante a prestação. Após o **encerramento formal**, a janela para **exportação assistida é de 30 dias corridos**. Ao final, executa-se a destinação dos dados ativos e das fotos, conforme instruções legítimas do controlador, eliminando ou desidentificando o que não precisa ser conservado. Exceções precisam de finalidade, fundamento, prazo de revisão e acesso restrito documentados.
 
 A política operacional aprovada para **backups é de 30 dias**, com exclusão controlada das cópias vencidas. Esse prazo não substitui obrigações legais ou conservação específica justificada. Excluir no ambiente ativo não apaga instantaneamente versões e cópias dos fornecedores. Antes de reabrir um ambiente restaurado, são reaplicados os pedidos já atendidos e as autorizações revogadas.
@@ -83,7 +89,9 @@ As condições comerciais de prazo, reembolso, exportação e backups foram apro
 
 Referências: [LGPD](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html), [ANPD — transferências](https://www.gov.br/anpd/pt-br/assuntos/assuntos-internacionais/transferencia-internacional-de-dados), [Resend — armazenamento e contratos](https://resend.com/security), [PagBank recorrente](https://developer.pagbank.com.br/docs/pagamentos-recorrentes).
 
-## Acompanhamento opcional — adendo em preparação
+## Acompanhamento opcional — adendo do rascunho
+
+O recurso foi publicado em 29/11/2026 e começa desativado por pet shop. A ativação depende do responsável e o início da captura depende do motorista. O teste físico do GPS no APK 1.0.3 continua pendente, inclusive com tela apagada. A publicação técnica não publica este documento nem aprova os fluxos descritos.
 
 Localização opcional durante transportes: quando ativada pelo pet shop e iniciada explicitamente pelo motorista, trata a última latitude, longitude, precisão e horário para acompanhamento da viagem pela equipe autorizada e pelo cliente com link temporário. Não acompanha fora do serviço nem guarda histórico de percurso. A sessão dura no máximo 12 horas; encerrar revoga o acesso e limpa a posição. Metadados encerrados são removidos após 24 horas pela manutenção. O pet shop deve informar o motorista e avaliar a base legal adequada à relação concreta; a permissão do aparelho e a ação de iniciar não substituem essa avaliação.
 

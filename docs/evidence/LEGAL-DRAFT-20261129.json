@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "scope": "local draft text correction after provider reply",
+  "files": {
+    "docs/POLITICA-DE-PRIVACIDADE.md": "528b8536d7b1bbc4250b0c1119b65002b6b82a9860aa4005f8418d6108cc13ca",
+    "docs/TERMOS-DE-USO.md": "59ec7db760450f278fd9af0d4a4db155c52e800e1db5607352041d9c76e164f4",
+    "docs/ACORDO-DE-TRATAMENTO-DE-DADOS.md": "c91547ccd60f4211886a4c9690f149bddfe7ab2cd8accbcd31edfd5e88c1d001",
+    "api/src/operatorLegalDrafts.ts": "b67a09bf511828ce74d4f9feded7a3d5962ff29eab3737aacba68dce4acd91c4"
+  },
+  "focusedTests": {
+    "file": "api/tests/legalTemplates.unit.test.ts",
+    "passed": 5,
+    "failed": 0
+  },
+  "draftChanges": [
+    "public booking and catalog data/purpose included",
+    "30-day transient request cleanup distinguished from confirmed records",
+    "GPS publication status corrected"
+  ],
+  "providerReview": "HOSTINGER-CONTRACT-20261129.json",
+  "runtimeRevisionUnchanged": "09dbaf55e9afd4045e3992b6bb4f47b02bf0ee22",
+  "existingDatabaseDraftUpdated": false,
+  "legalPublished": false,
+  "reviewMarkersPreserved": true,
+  "realMailSent": false,
+  "chargeCreated": false,
+  "hostingerChanged": false
+}

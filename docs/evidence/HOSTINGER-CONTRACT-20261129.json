@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/Sao_Paulo",
+  "provider": "Hostinger",
+  "vpsId": 2162451,
+  "evidence": {
+    "userProvidedVideo": {
+      "sha256": "43798d4a2b0f668b38e6202b5967dda1984ad0d803faa477395915da8c929aaf",
+      "subject": "PetCore — transferências e contrato aplicável à VPS em Campinas",
+      "senderShown": "Hostinger Compliance Team",
+      "emailHeadersVerified": false,
+      "messageDateVerified": false,
+      "fullVideoPublished": false
+    },
+    "privateInvoice": {
+      "sha256": "c9fb42009df1173752733f813b8f69e023e74b5f344f8a8e33c39add227a7c58",
+      "supplier": "Hostinger International Ltd.",
+      "country": "Cyprus",
+      "originalDownloadedThrough": "hPanel existing VPS invoice",
+      "copyArchivedPrivately": true,
+      "personalBillingDataPublished": false
+    },
+    "vpsOverview": {
+      "observed": true,
+      "location": "Brazil - Campinas"
+    },
+    "providerBackups": {
+      "observed": true,
+      "schedule": "weekly",
+      "copies": [
+        {
+          "createdDate": "2026-11-28",
+          "location": "Brasil"
+        },
+        {
+          "createdDate": "2026-11-21",
+          "location": "Brasil"
+        }
+      ],
+      "restorationPerformed": false,
+      "paidUpgradePurchased": false,
+      "locationGuaranteeForAllFutureBackups": false
+    }
+  },
+  "officialSources": {
+    "anpdAdequacyStatus": "vigente",
+    "anpdResolution": 32,
+    "anpdYear": 2026,
+    "anpdIndex": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd",
+    "dpa": "https://www.hostinger.com/legal/dpa",
+    "dpaPublicRevision": "2026-11-27"
+  },
+  "conclusion": {
+    "primaryHostingerReviewComplete": true,
+    "primaryMechanism": "ANPD adequacy for covered relationship with EU importer",
+    "onwardAccessMonitoringRequired": true,
+    "automaticNeedForProviderMigration": false,
+    "allDestinationsDeemedAdequate": false,
+    "overallLgpdCertification": false,
+    "resendMechanismResolved": false,
+    "legalPublished": false
+  },
+  "actions": {
+    "configurationChanged": false,
+    "termsAccepted": false,
+    "newMessageSent": false,
+    "newCost": false,
+    "beautyBarberModified": false
+  }
+}

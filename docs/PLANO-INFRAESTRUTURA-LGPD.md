@@ -1,6 +1,6 @@
 # Proposta de infraestrutura e e-mail para o PetCore
 
-**Situação atual: migração paga descartada pelo responsável em 14/11/2026 por custo.** Não contratar Google Cloud/Scaleway, criar recursos, aceitar contratos, alterar DNS ou migrar o PetCore com base neste documento. A homologação permanece no Railway e no Neon atuais. O estudo abaixo é referência histórica; não comprova regularização contratual dos fornecedores atuais.
+**Situação atual: migração paga descartada pelo responsável em 14/11/2026 por custo.** Não contratar Google Cloud/Scaleway, criar recursos, aceitar contratos, alterar DNS ou migrar o PetCore com base neste documento. Na data histórica deste estudo, a homologação permanecia no Railway/Neon; desde 20/11, aplicação, banco e arquivos ativos estão na Hostinger. A conferência principal da Hostinger foi concluída em 29/11, conforme REVISAO-HOSTINGER-20261129.md. O estudo abaixo é referência histórica; não comprova regularização contratual dos fornecedores atuais.
 
 O responsável chegou a autorizar a conferência da cotação final, depois cancelou essa etapa. A consulta à calculadora não vinculou uma conta de cobrança nem criou recurso. Os valores abaixo não são uma contratação aprovada nem uma cotação final completa.
 

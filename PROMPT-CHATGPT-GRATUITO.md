@@ -1,5 +1,13 @@
 # Continuação do PetCore — estado atual em 29/11/2026
 
+## Privacidade — resposta Hostinger analisada em 29/11
+
+O usuário forneceu vídeo da resposta Hostinger. A fatura original confirmou a contratante em Chipre; o painel confirmou VPS Campinas e duas cópias semanais em Brasil. **Conferência principal da Hostinger concluída**, com acompanhamento dos acessos posteriores. Não manter ausência de cláusulas ANPD desse fluxo abrangido como veto genérico nem exigir migração/custo adicional. Consulte docs/REVISAO-HOSTINGER-20261129.md e inventário. Não publicar a fatura/gravação nem reenviar consultas sem autorização.
+
+Isso não encerra Resend/Outlook/mapas nem aprova a política inteira. Finalizar o enquadramento específico e os textos; legal.published continua false. As três minutas e operatorLegalDrafts.ts foram corrigidos localmente para os pedidos públicos/catálogo, retenção transitória de 30 dias e GPS já publicado; os cinco testes focados passaram. Essas correções de rascunho **não foram aplicadas aos textos salvos na VPS** e não mudam a revisão de execução 09dbaf55. Atualizar os rascunhos salvos pelo fluxo administrativo com published=false antes da aprovação final; não sobrescrever versão salva sem conferir o estado atual.
+
+O teste físico do APK1.0.3/GPS em segundo plano é pendência opcional, não bloqueia toda a gestão com GPS desativado e sem anúncio dessa capacidade como validada. Não exigir cobrança artificial, nova infraestrutura ou contratação de advogado como passos técnicos obrigatórios. Recuperação de senha, restauração de banco/foto e guarda das chaves já têm evidências.
+
 ## GPS — publicado e conferido na Hostinger em 29/11
 
 Foi publicado acompanhamento para **Táxi Dog e entregas de produtos**, no mesmo PetCore. O responsável aprovou OpenStreetMap no mapa e um botão para abrir a rota no Google Maps, sem contratar API paga. O mapa interno mostra a última posição; **não calcula rota pelas ruas, distância ou previsão de chegada**. A navegação acontece no Google Maps.

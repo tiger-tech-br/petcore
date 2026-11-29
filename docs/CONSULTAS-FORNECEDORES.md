@@ -8,6 +8,10 @@ Atualizado em **19/11/2026**. Após autorização expressa do responsável, **as
 
 Objetivo: esclarecer as lacunas contratuais dos serviços atuais e registrar as respostas em [INVENTARIO-FORNECEDORES.md](INVENTARIO-FORNECEDORES.md). Os textos não incluem identificadores de recursos, credenciais ou dados de clientes. Se o fornecedor precisar vincular a resposta a um recurso, fornecer o identificador somente em chamado autenticado. Ausência de cláusula na pesquisa pública não prova ilegalidade; também não comprova regularização dos fluxos.
 
+## Resposta recebida — Hostinger, conferida em 29/11
+
+A resposta fornecida pelo responsável foi analisada e a entidade contratante/localização dos backups conferidas. A pendência principal da Hostinger foi encerrada com acompanhamento dos acessos posteriores; veja [a revisão](REVISAO-HOSTINGER-20261129.md). O vídeo não comprova resposta dos outros três fornecedores. Os textos abaixo são históricos e não devem ser reenviados automaticamente.
+
 ## Hostinger — VPS em Campinas
 
 **Destinatário:** gdpr@hostinger.com  
