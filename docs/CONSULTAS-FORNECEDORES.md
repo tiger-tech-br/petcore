@@ -1,6 +1,6 @@
 # PetCore — consultas de contratos e processamento
 
-Atualizado em **19/11/2026**. Após autorização expressa do responsável, **as quatro consultas abaixo foram enviadas e aceitas pela API do Resend**, cada uma com HTTP 200 e identificador de mensagem retornado. **Entrega aos destinatários e respostas dos fornecedores ainda estão pendentes.** Aceitação pela API não comprova entrega nem resolve as lacunas contratuais. [Registro do envio](evidence/PROVIDER-QUERIES-20261119.json).
+Atualizado em **29/11/2026**, preservando o registro dos envios de 19/11. Após autorização expressa do responsável, **as quatro consultas abaixo foram enviadas e aceitas pela API do Resend**, cada uma com HTTP 200 e identificador de mensagem retornado. **A resposta da Hostinger foi analisada em 29/11; não há resposta dos demais fornecedores comprovada nesta revisão.** Aceitação pela API não comprova entrega nem resolve as lacunas contratuais. [Registro do envio](evidence/PROVIDER-QUERIES-20261119.json).
 
 **Histórico:** em 15/11/2026 as consultas estavam preparadas e nenhuma havia sido enviada. Os textos mínimos revisados em 19/11 foram enviados somente após a autorização expressa posterior do responsável. Os assuntos e corpos abaixo registram esse envio; não são uma instrução para reenviar.
 
@@ -106,7 +106,7 @@ Para cada resposta, registrar privadamente: data, canal, protocolo, serviço/pla
 
 Não aceitar automaticamente “GDPR”, “LGPD compliant”, “região Brasil”, “dados cifrados” ou “EU SCC” como resposta completa ao mecanismo específico. Pedir o documento e o escopo correspondente, sem declarar que a falta de resposta já seja prova de infração.
 
-Qualquer nova conta, aceitação contratual, cobrança, recurso pago, troca de DNS ou migração depende da decisão do responsável. **A autorização expressa recebida em 19/11/2026 abrangeu somente o envio das quatro consultas com os destinatários, assuntos, corpos e Reply-To aprovados. Os quatro envios foram aceitos pela API; entrega e respostas seguem pendentes.** Os comprovantes detalhados foram guardados privadamente, sem publicar credenciais ou identificadores das mensagens.
+Qualquer nova conta, aceitação contratual, cobrança, recurso pago, troca de DNS ou migração depende da decisão do responsável. **A autorização expressa recebida em 19/11/2026 abrangeu somente o envio das quatro consultas com os destinatários, assuntos, corpos e Reply-To aprovados. Os quatro envios foram aceitos pela API em 19/11; a resposta Hostinger foi analisada em 29/11. Respostas dos demais fornecedores não foram comprovadas nesta revisão.** Os comprovantes detalhados foram guardados privadamente, sem publicar credenciais ou identificadores das mensagens.
 
 ## Resumo do envio autorizado em 19/11/2026
 
@@ -119,4 +119,4 @@ Foram enviados quatro e-mails separados, com os assuntos e textos acima, pelo Re
 | Railway | privacy@railway.com | Instrumento dos buckets em IAD e retenção ainda não esclarecida publicamente |
 | Resend | support@resend.com | Instrumento vigente para o uso brasileiro, sem pedir anexo ANPD |
 
-**Estado: quatro consultas enviadas e aceitas pela API. Entrega e respostas ainda pendentes; nenhum reenvio realizado.** [Registro sem credenciais](evidence/PROVIDER-QUERIES-20261119.json).
+**Estado em 29/11: quatro consultas enviadas e aceitas pela API em 19/11; resposta Hostinger analisada. Não há resposta dos demais fornecedores comprovada nesta revisão; nenhum reenvio realizado.** [Registro sem credenciais](evidence/PROVIDER-QUERIES-20261119.json).
